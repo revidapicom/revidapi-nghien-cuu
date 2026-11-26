@@ -5,8 +5,7 @@ App chạy hoàn toàn trên trình duyệt. Báo cáo lưu trong IndexedDB củ
 ## 0. Lấy API key RevidAPI (bắt buộc)
 
 1. Đăng ký ở [revidapi.com](https://revidapi.com).
-2. Vào [Dashboard → API key](https://revidapi.com/dashboard/api-keys) và tạo key. Key có dạng `sk_...`.
-3. Nên đặt trần chi tiêu theo ngày cho key.
+2. Vào [Dashboard → Cài đặt](https://revidapi.com/dashboard/settings) và sao chép API key. Key có dạng `sk_...`.
 
 App kiểm key bằng `GET https://revidapi.com/v1/account`, lệnh này miễn phí. Key đúng thì app mở. Key sai thì app báo lỗi và dừng ở màn hình nhập key.
 
@@ -83,7 +82,7 @@ Mỗi trình duyệt giữ báo cáo riêng, và mỗi người dùng nhập key
 
 | Hiện tượng | Cách xử lý |
 |---|---|
-| "Key không đúng" | Key bị thu hồi hoặc dán thiếu ký tự. Tạo key mới ở trang API key |
+| "Key không đúng" | Key bị thu hồi hoặc dán thiếu ký tự. Lấy key mới ở trang Cài đặt của RevidAPI |
 | "Không kết nối được revidapi.com" | Mất mạng hoặc revidapi.com đang bận. App vẫn mở nếu key đã kiểm thành công trong 7 ngày qua |
 | Báo cáo ít nguồn | Mở **Nâng cao**: nới khung thời gian, bật thêm nền tảng hoặc tăng trần credit |
 | Hết credit giữa chừng | Nạp thêm credit rồi lập lại; báo cáo dở dang không bị trừ phần chưa chạy |

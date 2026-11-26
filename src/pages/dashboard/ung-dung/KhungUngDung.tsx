@@ -47,7 +47,7 @@ export default function KhungLocal({ tieuDe, mo, icon, children }: {
           <label htmlFor="o-key" className="sr-only">API key</label>
           <input id="o-key" type="password" value={key} onChange={(e) => luu(e.target.value)} onBlur={() => { if (key.trim() !== banDau) location.reload(); }} placeholder="Dán API key RevidAPI (sk_…)"
             className="flex-1 min-w-0 basis-60 px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-950" />
-          <a href="https://revidapi.com/dashboard/api-keys" target="_blank" rel="noreferrer" className="text-violet-600">Lấy key</a>
+          <a href="https://revidapi.com/dashboard/settings" target="_blank" rel="noreferrer" className="text-violet-600">Lấy key</a>
           <span className="text-xs text-gray-500 w-full">Key lưu trong trình duyệt máy này và chỉ gửi tới revidapi.com. Xoá trắng ô rồi bấm ra ngoài để đăng xuất.</span>
         </div>
       )}

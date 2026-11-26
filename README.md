@@ -2,7 +2,7 @@
 
 Nghiên cứu thị trường bằng AI, chạy trên trình duyệt. Bạn nhập ngành hàng, app tự tìm video và bài viết trên TikTok, YouTube, Facebook, X, Google, Instagram, Douyin, Kuaishou và thư viện quảng cáo TikTok, đọc bình luận của khách rồi viết báo cáo kèm đề xuất hành động. Báo cáo lưu trên máy bạn (IndexedDB). Dữ liệu và AI đi qua [RevidAPI](https://revidapi.com).
 
-> **Cần API key RevidAPI để mở app.** Mỗi lần mở, app kiểm key với revidapi.com. Lệnh kiểm này miễn phí, không trừ credit. Nếu key không hợp lệ, app dừng ở màn hình nhập key. Lấy key ở [revidapi.com/dashboard/api-keys](https://revidapi.com/dashboard/api-keys).
+> **Cần API key RevidAPI để mở app.** Mỗi lần mở, app kiểm key với revidapi.com. Lệnh kiểm này miễn phí, không trừ credit. Nếu key không hợp lệ, app dừng ở màn hình nhập key. Lấy key ở [revidapi.com/dashboard/settings](https://revidapi.com/dashboard/settings).
 
 ![Trang chính](docs/images/03-trang-chinh.png)
 
